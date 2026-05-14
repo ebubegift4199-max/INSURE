@@ -1,0 +1,235 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navLinksCon{
+    display: flex;
+    gap: 1rem;
+}
+.navLinks{
+    font-family: sans-serif;
+    font-size: 11px;
+    text-decoration: none;
+    color: gray;
+    padding: 10px;
+    
+}
+
+.navLinks:hover{
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+/* body{ */
+    /* background-color: white; */
+    /* margin: 50px; */
+/* } */
+.logo{
+font-family: 'Courier New', Courier, monospace;
+/* margin: 50px; */
+}
+
+.jam{
+    width: 90px;
+    height: 23px;
+    font-size: 10px;
+    cursor: pointer;
+    outline: none;
+    /* color: black; */
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     display: flex;
+     gap: 1rem;
+     align-items: center;
+     padding: 15px;
+     justify-content: center;
+     text-decoration: none;
+     border: 2px solid white;
+      background-color: rgb(48, 42, 84);
+      color: white;
+}
+.jam:hover{
+    background-color: white;
+    color: black;
+}
+
+.heroSec{
+    /* max-width: 300px; */
+    background-color: rgb(48, 42, 84);
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    /* color: black; */
+    height: 70vh;
+    padding: 10rem;
+    
+}
+   
+
+img{
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    justify-content: right;   
+    border-radius: 10px;
+    padding: 15px;
+    position: relative;
+    top: 100px;
+}
+
+.index{
+    position: absolute;
+    /* z-index: 50; */
+    top: 10px;
+    left: 800px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+     width: 300px;
+     height: 300px;
+     /* size: 20px; */
+    
+}
+
+
+.myHero{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-direction: column;
+    font-size: 22px;
+    color: black;
+    color: white;
+}
+hr{
+    width: 100px;
+}
+.tail{
+    font-size: 50px;
+    font-weight: 800;
+    max-width: 350px;
+    margin: 50px;
+    margin-bottom: 10px;
+}
+.txt{
+    font-size: 15px;
+    max-width: 500px;
+}
+.secret{
+    display: flex;
+    padding: 15px;
+    gap: 10px;
+    font-size: 25px;
+    
+}
+
+.myDiv{
+    width: 30%;
+     height: 40vh;
+     font-size: 15px;
+     padding: 10px;
+     margin: 50px;
+     max-width: 700px;
+     /* background-image: url(./images/icon-snappy-process.svg); */
+}
+.nurse{
+    margin-top: 300px;
+}
+.power{
+    width: 100px;
+ margin: 10rem;  
+}
+
+.dex{
+   background-color: rgb(48, 42, 84);
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    height: 200px;
+    /* width: 100px; */
+    padding: 2rem;
+    margin: 100px;
+}
+.ton{
+      width: 100px;
+   /* max-width: 1000px; */
+      height: 20px;
+    font-size: 9px;
+    cursor: pointer;
+    outline: none;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     display: flex;
+     gap: 1rem;
+     align-items: center;
+     padding: 15px;
+     justify-content: center;
+     text-decoration: none;
+     border: 2px solid white;
+      background-color: rgb(48, 42, 84);
+      color: white;  
+}
+.ton:hover{
+    color: black;
+ background-color: white;
+}
+.spain{
+    max-width: 500px;
+}
+.tai{
+    color: white;
+    font-size: 35px;
+    font-weight: 200px;
+    max-width: 300px;
+    margin: 20px;
+}
+.pat{
+    color: gray;
+}
+.las{
+    margin-bottom: 30px;
+}
+.mysec{
+    background-color: whitesmoke;
+margin: 50px;
+}
+.ha{
+     width: 30%;
+     height: 40vh;
+     font-size: 15px;
+     padding: 10px;
+     margin: 50px;
+     max-width: 700px;
+}
+
+.log{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 50px;
+}
+
+.h{
+    margin-bottom: 20px;
+    color: gray;
+}
+
+p{
+    /* font-size: 12px; */
+
+}
+p:hover{
+    cursor: pointer;
+}
+.to{
+    text-decoration: none;
+}
+li{
+    text-decoration: none;
+}
